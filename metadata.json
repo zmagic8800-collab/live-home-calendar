@@ -1,0 +1,6 @@
+{
+  "name": "Home Calendar",
+  "description": "Transparent 3D glass live home-screen calendar widget with glowing festival artwork, flashing Hindu festivals, daily Panchang Tithi, and Indian holidays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

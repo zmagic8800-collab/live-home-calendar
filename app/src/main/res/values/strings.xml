@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Home Calendar</string>
+    <string name="widget_description">Live 3D Transparent Glass Calendar with Hindu Festivals, Panchang Tithi &amp; Indian Holidays</string>
+    <string name="tab_studio">3D Studio</string>
+    <string name="tab_festivals">Festivals &amp; Tithi</string>
+    <string name="tab_widget">Home Widget</string>
+    <string name="pin_widget_cta">Add 3D Widget to Home Screen</string>
+    <string name="cd_calendar_icon">3D Calendar Icon</string>
+    <string name="cd_festival_artwork">Current Festival Artwork</string>
+    <string name="cd_prev_day">Previous Day</string>
+    <string name="cd_next_day">Next Day</string>
+    <string name="cd_open_app">Open Home Calendar</string>
+    <string name="cd_open_upcoming">Open Full Year Upcoming Festivals</string>
+    <string name="cd_open_month">Open Full Month Calendar</string>
+</resources>
